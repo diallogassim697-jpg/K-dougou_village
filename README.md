@@ -1,5 +1,10 @@
 # Kédougou, terre des hommes
 
+## Réalisé par
+
+- **Nom :** Algassimou Diallo
+- **Classe :** APD7
+
 Site Django consacré à Kédougou : actualités, événements, histoire, galerie
 photos, informations pratiques et contact.
 
